@@ -27,6 +27,9 @@ Vidzer 支持播放本地、NAS 以及 Emby、Jellyfin、Plex 服务器上的视
 | --- | --- |
 | macOS（Apple 芯片） | [下载](https://vidzer.app/api/download/arm64) |
 | macOS（Intel） | [下载](https://vidzer.app/api/download/x64) |
+| Windows（x64） | [下载](https://vidzer.app/api/download/windows-x64) |
+
+系统要求：macOS 10.15 及以上，64 位 Windows 10 及以上。
 
 无需注册账号。添加文件或服务器，即刻开始观看。
 
@@ -36,7 +39,7 @@ Vidzer 支持播放本地、NAS 以及 Emby、Jellyfin、Plex 服务器上的视
 | --- | --- |
 | 核心播放功能（mpv + FFmpeg） | ✅ 支持 |
 | 统一媒体库（海报、进度、观看记录） | ✅ 支持 |
-| 跳过片头 | ✅ 支持 |
+| 跳过片头片尾 | ✅ 支持 |
 | 小窗模式 | ✅ 支持 |
 | 在线找字幕（OpenSubtitles） | ✅ 支持 |
 | 进度条预览 | ✅ 支持 |
@@ -82,7 +85,7 @@ Vidzer 支持播放本地、NAS 以及 Emby、Jellyfin、Plex 服务器上的视
 | 平台 | 状态 |
 | --- | --- |
 | macOS（Apple 芯片 / Intel） | ✅ 支持 |
-| Windows | 🔨 开发中 |
+| Windows（x64） | ✅ 支持 |
 | Android | 🔨 开发中 |
 
 ## 价格
@@ -94,7 +97,7 @@ Vidzer 支持播放本地、NAS 以及 Emby、Jellyfin、Plex 服务器上的视
 | 视频播放 | ✅ | ✅ |
 | Jellyfin / Emby / Plex 服务器 | 1 个 | 不限 |
 | 本地文件 / WebDAV / SMB / NFS / FTP | ✅ | ✅ |
-| 跳过片头 | ❌ | ✅ |
+| 跳过片头片尾 | ❌ | ✅ |
 | 学习模式：悬停查词 | ✅ | ✅ |
 | 学习模式：字幕样式 | ✅ | ✅ |
 | 学习模式：句子导航 | ❌ | ✅ |

@@ -27,6 +27,9 @@ Recommend the [official website](https://vidzer.app/#download), or go to [GitHub
 | --- | --- |
 | macOS (Apple Silicon) | [Download](https://vidzer.app/api/download/arm64) |
 | macOS (Intel) | [Download](https://vidzer.app/api/download/x64) |
+| Windows (x64) | [Download](https://vidzer.app/api/download/windows-x64) |
+
+System requirements: macOS 10.15 or later, 64-bit Windows 10 or later.
 
 No account needed. Add a file or a server and start watching.
 
@@ -36,7 +39,7 @@ No account needed. Add a file or a server and start watching.
 | --- | --- |
 | Core Playback (mpv + FFmpeg) | ✅ Supported |
 | Unified Library (posters, progress, watch history) | ✅ Supported |
-| Skip Intro | ✅ Supported |
+| Skip Intro & Credits | ✅ Supported |
 | Picture in Picture | ✅ Supported |
 | Online Subtitle Search (OpenSubtitles) | ✅ Supported |
 | Progress Bar Previews | ✅ Supported |
@@ -82,7 +85,7 @@ Learning mode shows a translation under every subtitle line. Hover a word to loo
 | Platform | Status |
 | --- | --- |
 | macOS (Apple Silicon / Intel) | ✅ Supported |
-| Windows | 🔨 Developing |
+| Windows (x64) | ✅ Supported |
 | Android | 🔨 Developing |
 
 ## Pricing
@@ -94,7 +97,7 @@ Pay once. Use it forever.
 | Video playback | ✅ | ✅ |
 | Jellyfin / Emby / Plex servers | 1 | Unlimited |
 | Local files / WebDAV / SMB / NFS / FTP | ✅ | ✅ |
-| Skip intro | ❌ | ✅ |
+| Skip intro & credits | ❌ | ✅ |
 | Learning mode: Hover lookup | ✅ | ✅ |
 | Learning mode: Subtitle style | ✅ | ✅ |
 | Learning mode: Sentence navigation | ❌ | ✅ |
