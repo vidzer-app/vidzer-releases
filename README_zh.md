@@ -27,9 +27,16 @@ Vidzer 支持播放本地、NAS 以及 Emby、Jellyfin、Plex 服务器上的视
 | --- | --- |
 | macOS（Apple 芯片） | [下载](https://vidzer.app/api/download/arm64) |
 | macOS（Intel） | [下载](https://vidzer.app/api/download/x64) |
-| Windows（x64） | [下载](https://vidzer.app/api/download/windows-x64) |
+| Windows（x64 安装版） | [下载](https://vidzer.app/api/download/windows-x64) |
+| Windows（x64 免安装版） | [下载](https://vidzer.app/api/download/windows-x64-portable) |
+| Android（ARM64） | [下载](https://vidzer.app/api/download/android-arm64) |
+| Android（ARM 32 位） | [下载](https://vidzer.app/api/download/android-arm) |
+| Android（x86_64） | [下载](https://vidzer.app/api/download/android-x64) |
+| Android（通用版） | [下载](https://vidzer.app/api/download/android-universal) |
 
-系统要求：macOS 10.15 及以上，64 位 Windows 10 及以上。
+Android 版同样适用于 Android TV。不确定选哪个时，下载通用版即可。
+
+系统要求：macOS 12 及以上，64 位 Windows 10 及以上，Android 7.0 及以上。
 
 无需注册账号。添加文件或服务器，即刻开始观看。
 
@@ -85,8 +92,9 @@ Vidzer 支持播放本地、NAS 以及 Emby、Jellyfin、Plex 服务器上的视
 | 平台 | 状态 |
 | --- | --- |
 | macOS（Apple 芯片 / Intel） | ✅ 支持 |
-| Windows（x64） | ✅ 支持 |
-| Android | 🔨 开发中 |
+| Windows（x64，安装版 / 免安装版） | ✅ 支持 |
+| Android | ✅ 支持 |
+| Android TV | ✅ 支持 |
 
 ## 价格
 
@@ -95,7 +103,7 @@ Vidzer 支持播放本地、NAS 以及 Emby、Jellyfin、Plex 服务器上的视
 | 功能 | 免费版 | Pro |
 | --- | --- | --- |
 | 视频播放 | ✅ | ✅ |
-| Jellyfin / Emby / Plex 服务器 | 1 个 | 不限 |
+| Jellyfin / Emby / Plex 服务器 | 3 个 | 不限 |
 | 本地文件 / WebDAV / SMB / NFS / FTP | ✅ | ✅ |
 | 跳过片头片尾 | ❌ | ✅ |
 | 学习模式：悬停查词 | ✅ | ✅ |

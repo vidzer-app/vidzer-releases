@@ -27,9 +27,16 @@ Recommend the [official website](https://vidzer.app/#download), or go to [GitHub
 | --- | --- |
 | macOS (Apple Silicon) | [Download](https://vidzer.app/api/download/arm64) |
 | macOS (Intel) | [Download](https://vidzer.app/api/download/x64) |
-| Windows (x64) | [Download](https://vidzer.app/api/download/windows-x64) |
+| Windows (x64 Installer) | [Download](https://vidzer.app/api/download/windows-x64) |
+| Windows (x64 Portable, no install) | [Download](https://vidzer.app/api/download/windows-x64-portable) |
+| Android (ARM64) | [Download](https://vidzer.app/api/download/android-arm64) |
+| Android (ARM 32-bit) | [Download](https://vidzer.app/api/download/android-arm) |
+| Android (x86_64) | [Download](https://vidzer.app/api/download/android-x64) |
+| Android (Universal) | [Download](https://vidzer.app/api/download/android-universal) |
 
-System requirements: macOS 10.15 or later, 64-bit Windows 10 or later.
+The Android builds also run on Android TV. Not sure which one to pick? Use Universal.
+
+System requirements: macOS 12 or later, 64-bit Windows 10 or later, Android 7.0 or later.
 
 No account needed. Add a file or a server and start watching.
 
@@ -85,8 +92,9 @@ Learning mode shows a translation under every subtitle line. Hover a word to loo
 | Platform | Status |
 | --- | --- |
 | macOS (Apple Silicon / Intel) | ✅ Supported |
-| Windows (x64) | ✅ Supported |
-| Android | 🔨 Developing |
+| Windows (x64, installer / portable) | ✅ Supported |
+| Android | ✅ Supported |
+| Android TV | ✅ Supported |
 
 ## Pricing
 
@@ -95,7 +103,7 @@ Pay once. Use it forever.
 | Feature | Free | Pro |
 | --- | --- | --- |
 | Video playback | ✅ | ✅ |
-| Jellyfin / Emby / Plex servers | 1 | Unlimited |
+| Jellyfin / Emby / Plex servers | 3 | Unlimited |
 | Local files / WebDAV / SMB / NFS / FTP | ✅ | ✅ |
 | Skip intro & credits | ❌ | ✅ |
 | Learning mode: Hover lookup | ✅ | ✅ |
