@@ -29,12 +29,13 @@ Vidzer 支持播放本地、NAS 以及 Emby、Jellyfin、Plex 服务器上的视
 | macOS（Intel） | [下载](https://vidzer.app/api/download/x64) |
 | Windows（x64 安装版） | [下载](https://vidzer.app/api/download/windows-x64) |
 | Windows（x64 免安装版） | [下载](https://vidzer.app/api/download/windows-x64-portable) |
+| Android（Google Play） | [前往 Google Play](https://play.google.com/store/apps/details?id=app.vidzer.vidzer&hl=zh) |
 | Android（ARM64） | [下载](https://vidzer.app/api/download/android-arm64) |
 | Android（ARM 32 位） | [下载](https://vidzer.app/api/download/android-arm) |
 | Android（x86_64） | [下载](https://vidzer.app/api/download/android-x64) |
 | Android（通用版） | [下载](https://vidzer.app/api/download/android-universal) |
 
-Android 版同样适用于 Android TV。不确定选哪个时，下载通用版即可。
+Android 版同样适用于 Android TV。不确定选哪个 APK 时，下载通用版即可。
 
 系统要求：macOS 12 及以上，64 位 Windows 10 及以上，Android 7.0 及以上。
 

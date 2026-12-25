@@ -29,12 +29,13 @@ Recommend the [official website](https://vidzer.app/#download), or go to [GitHub
 | macOS (Intel) | [Download](https://vidzer.app/api/download/x64) |
 | Windows (x64 Installer) | [Download](https://vidzer.app/api/download/windows-x64) |
 | Windows (x64 Portable, no install) | [Download](https://vidzer.app/api/download/windows-x64-portable) |
+| Android (Google Play) | [Get it on Google Play](https://play.google.com/store/apps/details?id=app.vidzer.vidzer) |
 | Android (ARM64) | [Download](https://vidzer.app/api/download/android-arm64) |
 | Android (ARM 32-bit) | [Download](https://vidzer.app/api/download/android-arm) |
 | Android (x86_64) | [Download](https://vidzer.app/api/download/android-x64) |
 | Android (Universal) | [Download](https://vidzer.app/api/download/android-universal) |
 
-The Android builds also run on Android TV. Not sure which one to pick? Use Universal.
+The Android builds also run on Android TV. Not sure which APK to pick? Use Universal.
 
 System requirements: macOS 12 or later, 64-bit Windows 10 or later, Android 7.0 or later.
 
